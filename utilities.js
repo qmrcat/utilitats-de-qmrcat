@@ -25,6 +25,16 @@ window.UTILITIES = [
     repository: 'https://github.com/qmrcat/Pissarra'
   },
   {
+    id: 'pageplus-web',
+    name: 'PagePlus Web',
+    description: 'Aplicació d\'autoedició (DTP) per al navegador inspirada en **Serif PagePlus X9**. Està escrita en HTML, CSS i JavaScript sense cap framework, funciona sense connexió i té **tema fosc (per defecte) i clar**. La interfície s\'adapta a **PC, tauleta i mòbil** (ratolí, llapis i pantalla tàctil).',
+    category: 'Escriptura', icon: 'grid', color: 'teal',
+    tags: ['PDF', 'Impressió', 'Estudi'],
+    keywords: ['autoedició', 'estudi', 'apunts', 'imprimir', 'pdf', 'imatges', 'plantilles'],
+    url: 'https://qmrcat.github.io/pageplus-web/',
+    repository: 'https://github.com/qmrcat/pageplus-web'
+  },
+  {
     id: 'plec-estudi-de-maquetacio',
     name: 'Plec · Estudi de maquetació',
     description: 'Editor de publicacions en català, inspirat en el flux de treball dels programes d’autoedició com PagePlus X9.',
