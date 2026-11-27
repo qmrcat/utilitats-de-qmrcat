@@ -5,6 +5,16 @@
    Fes servir un id únic i URL https:// per a l'eina i el repositori. */
 window.UTILITIES = [
   {
+    id: 'sensefons',
+    name: 'Sensefons',
+    description: 'Web per eliminar automàticament el fons d’una imatge. HTML, CSS i JavaScript modern (mòduls ES), sense frameworks, backend, claus d’API ni eines de compilació.',
+    category: 'Imatges', icon: 'grid', color: 'rose',
+    tags: ['Eliminació de fons', 'Imatge'],
+    keywords: ['imatge', 'fons', 'eliminar', 'retallar'],
+    url: 'https://qmrcat.github.io/sensefons/',
+    repository: 'https://github.com/qmrcat/sensefons'
+  },
+  {
     id: 'pissarra',
     name: 'Pissarra',
     description: 'Pissarra digital per escriure i dibuixar.',
